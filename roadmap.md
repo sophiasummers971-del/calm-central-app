@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Add a signed-in journal assistant with explicit entry selection, safe streamed guidance and private in-app answers; verify with real input.
+
 - [x] Add password recovery, privacy and terms pages; public browser flows verified on phone and desktop, 17 tests pass and build is clean.
 - [x] Add confirmed operator details to privacy and terms: Sj-insides, Sophia Jade Summers, Essex, UK.
 - [ ] Complete legal notices with public contact details, processing bases, exact retention periods, transfer safeguards and approved terms (not supplied); verify an actual recovery email and password change (requires emailed recovery link).
