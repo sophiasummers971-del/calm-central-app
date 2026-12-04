@@ -16,3 +16,4 @@
 - Remote MCP tools use managed OAuth and caller-scoped RLS clients; device-local records remain browser-only and are never migrated for integrations.
 - Keep browser tools in their owning screen with shared UI actions and static-name telemetry; server tools live in src/lib/mcp and generated transport routes are plugin-owned.
 - Password recovery uses browser Cloud Auth through a service layer; allow password updates only with a verified user and keep recovery pages out of the sitemap.
+- Journal advice uses an authenticated, same-origin streaming route and the AI Gateway SDK; share only explicitly selected local entries with consent, keep full conversation context ephemeral, and never expose device-local journal data through remote MCP.

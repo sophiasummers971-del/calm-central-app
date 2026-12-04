@@ -35,6 +35,7 @@ import { Route as SymptomCheckerRouteImport } from './routes/symptom-checker'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as WellnessGuidesRouteImport } from './routes/wellness-guides'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as ApiJournalAssistantRouteImport } from './routes/api/journal-assistant'
 import { Route as DotlovableOauthConsentRouteImport } from './routes/[.]lovable.oauth.consent'
 import { Route as ApiOauthGoogleReturnRouteImport } from './routes/api/oauth/google/return'
 
@@ -169,6 +170,11 @@ const Char91DotwellKnownChar93OauthProtectedResourceRoute =
     path: '/.well-known/oauth-protected-resource',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ApiJournalAssistantRoute = ApiJournalAssistantRouteImport.update({
+  id: '/api/journal-assistant',
+  path: '/api/journal-assistant',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DotlovableOauthConsentRoute = DotlovableOauthConsentRouteImport.update({
   id: '/.lovable/oauth/consent',
   path: '/.lovable/oauth/consent',
@@ -207,6 +213,7 @@ export interface FileRoutesByFullPath {
   '/terms': typeof TermsRoute
   '/wellness-guides': typeof WellnessGuidesRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/api/journal-assistant': typeof ApiJournalAssistantRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
   '/api/oauth/google/return': typeof ApiOauthGoogleReturnRoute
 }
@@ -237,6 +244,7 @@ export interface FileRoutesByTo {
   '/terms': typeof TermsRoute
   '/wellness-guides': typeof WellnessGuidesRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/api/journal-assistant': typeof ApiJournalAssistantRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
   '/api/oauth/google/return': typeof ApiOauthGoogleReturnRoute
 }
@@ -268,6 +276,7 @@ export interface FileRoutesById {
   '/terms': typeof TermsRoute
   '/wellness-guides': typeof WellnessGuidesRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/api/journal-assistant': typeof ApiJournalAssistantRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
   '/api/oauth/google/return': typeof ApiOauthGoogleReturnRoute
 }
@@ -300,6 +309,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/wellness-guides'
     | '/.well-known/oauth-protected-resource'
+    | '/api/journal-assistant'
     | '/.lovable/oauth/consent'
     | '/api/oauth/google/return'
   fileRoutesByTo: FileRoutesByTo
@@ -330,6 +340,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/wellness-guides'
     | '/.well-known/oauth-protected-resource'
+    | '/api/journal-assistant'
     | '/.lovable/oauth/consent'
     | '/api/oauth/google/return'
   id:
@@ -360,6 +371,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/wellness-guides'
     | '/.well-known/oauth-protected-resource'
+    | '/api/journal-assistant'
     | '/.lovable/oauth/consent'
     | '/api/oauth/google/return'
   fileRoutesById: FileRoutesById
@@ -391,6 +403,7 @@ export interface RootRouteChildren {
   TermsRoute: typeof TermsRoute
   WellnessGuidesRoute: typeof WellnessGuidesRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  ApiJournalAssistantRoute: typeof ApiJournalAssistantRoute
   DotlovableOauthConsentRoute: typeof DotlovableOauthConsentRoute
   ApiOauthGoogleReturnRoute: typeof ApiOauthGoogleReturnRoute
 }
@@ -579,6 +592,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/journal-assistant': {
+      id: '/api/journal-assistant'
+      path: '/api/journal-assistant'
+      fullPath: '/api/journal-assistant'
+      preLoaderRoute: typeof ApiJournalAssistantRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/.lovable/oauth/consent': {
       id: '/.lovable/oauth/consent'
       path: '/.lovable/oauth/consent'
@@ -624,6 +644,7 @@ const rootRouteChildren: RootRouteChildren = {
   WellnessGuidesRoute: WellnessGuidesRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
+  ApiJournalAssistantRoute: ApiJournalAssistantRoute,
   DotlovableOauthConsentRoute: DotlovableOauthConsentRoute,
   ApiOauthGoogleReturnRoute: ApiOauthGoogleReturnRoute,
 }

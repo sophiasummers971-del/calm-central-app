@@ -29,7 +29,7 @@ function PrivacyPage() {
   return (
     <PageShell title="Privacy notice" intro="Your information, clearly explained.">
       <article className="max-w-3xl space-y-8 leading-relaxed">
-        <p className="text-sm text-muted-foreground">Last updated: 08/11/2026</p>
+        <p className="text-sm text-muted-foreground">Last updated: 04/12/2026</p>
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">Who operates My Life Folder</h2>
           <p>
@@ -78,6 +78,14 @@ function PrivacyPage() {
             service and its model provider. Only include information you are comfortable sending.
             Saved concerns and summaries remain in this browser. This notice does not promise that
             service providers retain no data.
+          </p>
+          <p>
+            The in-app journal assistant requires sign-in and your agreement before sending selected
+            journal entries, your question and the current conversation to Lovable’s AI service and
+            its model provider. Your journal is not uploaded automatically. Answers are held only
+            while the journal page is open, are not saved to your account and are cleared when you
+            leave the page or start a new conversation. This is separate from remote assistant
+            access.
           </p>
           <p>
             If you enable goal alerts, Firebase processes a device messaging token and notification

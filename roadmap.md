@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Add a signed-in journal assistant with explicit entry selection, safe streamed guidance and private in-app answers; verify with real input.
+- [x] Add a signed-in journal assistant with explicit entry selection, safe streamed guidance and private in-app answers; real AI question and follow-up verified as a temporary test user, with consent gate, signed-out denial, conversation clearing and phone layout checked. Not published in this turn.
 
 - [x] Add password recovery, privacy and terms pages; public browser flows verified on phone and desktop, 17 tests pass and build is clean.
 - [x] Add confirmed operator details to privacy and terms: Sj-insides, Sophia Jade Summers, Essex, UK.
