@@ -38,4 +38,5 @@
 - [x] Move read-aloud and bigger-text controls into Settings.
 - [x] Replace bottom-only navigation with grouped top/side navigation and animated subfolders.
 - [x] Verify connected-account flows and refreshed pages.
-- [ ] Add the public contact email and confirmed retention rules to privacy/terms, then publish (awaiting a full email address, which records the proposed seven days covers and when the period starts; do not add the incomplete answer "S.").
+- [ ] Add SJ.Insides0131@gmail.com and the confirmed support retention rule to privacy/terms, then check both pages (support messages and screenshots: seven days from sending; describe deletion as planned until enforcement is verified).
+- [ ] Publish the completed legal-page updates; seven-day deletion enforcement remains separate work and must be verified before claiming it is active.

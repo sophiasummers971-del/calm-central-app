@@ -34,8 +34,11 @@ function PrivacyPage() {
           <h2 className="font-display text-xl font-bold">Who operates My Life Folder</h2>
           <p>
             My Life Folder is operated by Sophia Jade Summers under the name Sj-insides, based in
-            Essex, United Kingdom. For privacy questions or requests, contact the operator through
-            Messages to help.
+            Essex, United Kingdom. For privacy questions or requests, email{" "}
+            <a href="mailto:SJ.Insides0131@gmail.com" className="font-semibold underline break-all">
+              SJ.Insides0131@gmail.com
+            </a>
+            . You can also use Messages to help.
           </p>
         </section>
         <section className="space-y-3">
@@ -59,6 +62,25 @@ function PrivacyPage() {
             message, your email address, topic, message and any screenshot are sent to the app’s
             backend. Authorised support administrators can read submissions and manage their status.
             Avoid including passwords or unnecessary medical information in support messages.
+          </p>
+        </section>
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">Support retention plan</h2>
+          <p>
+            The operator has selected a retention period of seven days from when a support
+            message is sent, covering the message, its contact information and any attached
+            screenshot. The period starts when sent, not when resolved, and applies whether or
+            not the request has been resolved. It does not apply to your account, device-local
+            health records or the separate provider retention periods described in this notice.
+          </p>
+          <p>
+            Automatic deletion under this plan is not yet implemented. Support messages and
+            screenshots may therefore remain longer than seven days until the deletion process
+            is enabled and verified. For a deletion request now, email{" "}
+            <a href="mailto:SJ.Insides0131@gmail.com" className="font-semibold underline break-all">
+              SJ.Insides0131@gmail.com
+            </a>
+            .
           </p>
         </section>
         <section className="space-y-3">
@@ -147,14 +169,14 @@ function PrivacyPage() {
             Use Settings to back up or clear device-local records. Clearing local records does not
             delete your account, support submissions, connection credentials or service-provider
             logs. For access, correction or deletion requests relating to server-held information,
-            use Messages to help. You may also raise a concern with your local data protection
+            email SJ.Insides0131@gmail.com or use Messages to help. You may also raise a concern with your local data protection
             authority, including the UK Information Commissioner’s Office.
           </p>
           <p>
-            A public contact address and privacy email, applicable processing bases, specific
-            retention periods and international-transfer safeguards still need to be supplied and
-            verified. This notice describes current app behaviour and remains incomplete until those
-            details and the legal wording are confirmed.
+            Applicable processing bases, retention periods for other server-held information,
+            international-transfer safeguards and approved legal wording still need confirmation.
+            The support retention plan also needs an implemented and verified deletion process.
+            This notice remains incomplete until those matters are addressed.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button variant="outline" asChild>

@@ -30,12 +30,16 @@ function TermsPage() {
   return (
     <PageShell title="Terms of use" intro="A clear understanding of your personal folder.">
       <article className="max-w-3xl space-y-8 leading-relaxed">
-        <p className="text-sm text-muted-foreground">Last updated: 08/11/2026</p>
+        <p className="text-sm text-muted-foreground">Last updated: 11/12/2026</p>
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">Service operator</h2>
           <p>
             My Life Folder is operated by Sophia Jade Summers under the name Sj-insides, based in
-            Essex, United Kingdom. Questions about these terms can be sent through Messages to help.
+            Essex, United Kingdom. Questions about these terms can be emailed to{" "}
+            <a href="mailto:SJ.Insides0131@gmail.com" className="font-semibold underline break-all">
+              SJ.Insides0131@gmail.com
+            </a>
+            . You can also use Messages to help.
           </p>
         </section>
         <section className="space-y-3">
@@ -86,13 +90,20 @@ function TermsPage() {
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">Privacy, changes and your rights</h2>
           <p>
+            The planned retention period for support messages and attached screenshots is seven
+            days from when the message is sent, whether resolved or not. Automatic deletion is
+            not yet implemented, so these records may currently remain longer. This period
+            does not apply to accounts or device-local health records. The privacy notice explains
+            the plan, separate provider periods and how to request deletion.
+          </p>
+          <p>
             The privacy notice explains current information handling. These terms may be updated as
             the service changes; check the date above. Nothing here removes rights or protections
             that cannot lawfully be excluded.
           </p>
           <p>
-            A public contact address and approved terms, including any governing-law provisions,
-            still need confirmation. The operator’s location does not by itself establish those
+            Approved terms, including any governing-law provisions, still need confirmation.
+            The operator’s location does not by itself establish those
             provisions. These terms remain an operational draft, not confirmation of complete legal
             launch readiness.
           </p>
