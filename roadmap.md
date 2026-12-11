@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Close the selected private admin screenshot-link warning: fresh role checks, non-cacheable responses and user-scoped attachment cache; 26 tests pass and a temporary test admin's screenshot request is denied immediately after role removal. Test request and role removed; not published.
+
 - [x] Fix all known production dependency vulnerabilities; lockfile scan reports none across 61 production dependencies, all 24 tests pass, build is clean and browser navigation, journal saving and primary service pages pass.
 
 - [x] Add a signed-in journal assistant with explicit entry selection, safe streamed guidance and private in-app answers; real AI question and follow-up verified as a temporary test user, with consent gate, signed-out denial, conversation clearing and phone layout checked. Not published in this turn.

@@ -105,14 +105,16 @@ function StatusCard({
 }
 
 function ScreenshotPreview({ id, topic }: { id: string; topic: string | null }) {
+  const { user } = useSessionUser();
   const fetchFn = useServerFn(getSupportScreenshot);
   const [show, setShow] = useState(false);
   const query = useQuery({
-    queryKey: ["support-screenshot", id],
+    queryKey: ["support-screenshot", user?.id, id],
     queryFn: () => fetchFn({ data: { id } }),
-    enabled: show,
+    enabled: show && Boolean(user),
     staleTime: 0,
     gcTime: 0,
+    retry: false,
   });
 
   if (!show) {

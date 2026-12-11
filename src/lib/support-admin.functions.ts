@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { setResponseHeader } from "@tanstack/react-start/server";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 
 export type SupportStatus = "open" | "in_progress" | "resolved";
@@ -53,43 +54,14 @@ export const getSupportScreenshot = createServerFn({ method: "POST" })
     return { id: input.id };
   })
   .handler(async ({ data, context }): Promise<{ dataUrl: string | null }> => {
-    const { data: isAdmin, error: roleError } = await context.supabase.rpc("has_role", {
-      _user_id: context.userId,
-      _role: "admin",
-    });
-    if (roleError) throw roleError;
-    if (!isAdmin) throw new Error("Not allowed");
-
-    const { data: row, error } = await context.supabase
-      .from("support_requests")
-      .select("screenshot_path")
-      .eq("id", data.id)
-      .maybeSingle();
-    if (error) throw error;
-    if (!row?.screenshot_path) return { dataUrl: null };
-
-    const file = await context.supabase.storage
-      .from("support-screenshots")
-      .download(row.screenshot_path);
-    if (file.error || !file.data) return { dataUrl: null };
-
-    const bytes = new Uint8Array(await file.data.arrayBuffer());
-    let binary = "";
-    const chunk = 0x8000;
-    for (let i = 0; i < bytes.length; i += chunk) {
-      binary += String.fromCharCode(...bytes.subarray(i, i + chunk));
-    }
-    const type = file.data.type || "image/png";
-    return { dataUrl: `data:${type};base64,${btoa(binary)}` };
+    setResponseHeader("Cache-Control", "private, no-store");
+    const { readSupportScreenshot } = await import("./support-screenshot.server");
+    return readSupportScreenshot(context.supabase, context.userId, data.id);
   });
 
 export const updateSupportRequest = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: {
-    id: string;
-    status: SupportStatus;
-    resolverNotes: string;
-  }) => {
+  .inputValidator((input: { id: string; status: SupportStatus; resolverNotes: string }) => {
     if (!input?.id) throw new Error("Missing id");
     if (!["open", "in_progress", "resolved"].includes(input.status)) {
       throw new Error("Invalid status");
