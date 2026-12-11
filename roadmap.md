@@ -38,4 +38,4 @@
 - [x] Move read-aloud and bigger-text controls into Settings.
 - [x] Replace bottom-only navigation with grouped top/side navigation and animated subfolders.
 - [x] Verify connected-account flows and refreshed pages.
-- [ ] Add public contact details + retention periods to privacy/terms, then publish (needs details from user)
+- [ ] Add the public contact email and confirmed retention rules to privacy/terms, then publish (awaiting a full email address, which records the proposed seven days covers and when the period starts; do not add the incomplete answer "S.").

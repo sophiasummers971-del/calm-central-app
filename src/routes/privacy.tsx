@@ -29,7 +29,7 @@ function PrivacyPage() {
   return (
     <PageShell title="Privacy notice" intro="Your information, clearly explained.">
       <article className="max-w-3xl space-y-8 leading-relaxed">
-        <p className="text-sm text-muted-foreground">Last updated: 04/12/2026</p>
+        <p className="text-sm text-muted-foreground">Last updated: 11/12/2026</p>
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">Who operates My Life Folder</h2>
           <p>
@@ -103,6 +103,42 @@ function PrivacyPage() {
             message bodies or screenshots through these remote tools. Hosting and service providers
             may process technical logs to run and troubleshoot the service. Some errors may contain
             provider-returned information.
+          </p>
+        </section>
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">Visitor statistics and hosting</h2>
+          <p>
+            Lovable collects visitor statistics for the published site, not the editor preview. Its
+            analytics uses no cookies, stores nothing on your device, does not keep IP addresses and
+            does not identify visitors. Lovable collects this data for us.{" "}
+            <a href="https://lovable.dev/privacy" className="font-semibold underline">
+              Lovable’s privacy policy
+            </a>{" "}
+            explains how it handles it.
+          </p>
+          <p>
+            It records pages visited, where visitors came from, their country, browser, operating
+            system and device type, how long they stay, how fast pages load and errors. It also
+            records button and link clicks and the app’s page-discovery tool events, including the
+            tool name, outcome and duration. Detailed data is kept for 90 days and daily summaries
+            for a year.
+          </p>
+          <p>
+            We record clicks and other actions for every visitor, unless your browser sends a Global
+            Privacy Control signal. We count basic visit statistics for every visitor: pages
+            visited, time on page, page speed and errors. This uses no cookies and does not identify
+            you.
+          </p>
+          <p>
+            Our hosting provider sets one strictly necessary cookie. It makes sure every page you
+            load comes from the same version of the site. It holds no information about you and
+            expires within 7 days.
+          </p>
+          <p>
+            Fonts are loaded from Google Fonts. Your browser requests font files from Google, which
+            receives the connection information needed to deliver them. Account sessions,
+            device-local records and optional connected services are separate from visitor analytics
+            and are described above.
           </p>
         </section>
         <section className="space-y-3">
